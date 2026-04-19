@@ -40,7 +40,7 @@
 
 .promo-box {
     margin-top: 15px;
-    background: #ffeaf3;
+    background: grey;
     padding: 10px;
     border-radius: 8px;
     text-align: center;
@@ -49,7 +49,7 @@
 .btn-sidebar {
     display: inline-block;
     margin-top: 10px;
-    background: #d63384;
+    background: black;
     color: white;
     padding: 5px 10px;
     border-radius: 5px;
@@ -119,8 +119,8 @@ header {
 /* BANNER */
 #banner{
  width: 100%;
- background-image: url(../Media/banner.jpg); 
- height:700px;
+ background-image: url(../Media/Logo.PNG); 
+ height: 800px;
  margin-top: 40px;
  display: flex;
  padding: 0px 133px;
@@ -134,7 +134,7 @@ header {
 #banner .box-left h2 {
   font-size: 48px;
   margin-top: 75px;
-  color: #ed8db3;
+  color: black;
 }
 
 
